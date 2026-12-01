@@ -1,0 +1,76 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.card {
+    width: 200px;
+    padding: 10px;
+    border-radius: 16px;
+    background-color: #00823f;
+    color: white;
+    transition: transform 0.2s ease; 
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 5px rgba(0, 57, 9, 0.35);
+}
+
+/* .section-title {
+    position: relative;
+}
+
+.section-title::before {
+    content: "●";
+    color: green;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background-color: green;
+}
+
+.section-title:hover::after {
+    width: 100%;
+} */
+
+/* .btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 40px;
+    border-radius: 8px;
+    background-color: rgb(91, 232, 100);
+    cursor: pointer;
+}
+
+.btn:hover {
+    color: white;
+    background-color: rgb(15, 106, 42);
+}
+
+.btn:active {
+    transform: scale(0.8);
+}
+
+input {
+    width: 200px;
+    border-radius: 8px;
+    padding: 10px 5px;
+    border: 2px solid rgb(52, 41, 41);
+    outline: none;
+}
+
+input:focus {
+    border: 2px solid rgb(91, 232, 100);
+} */
